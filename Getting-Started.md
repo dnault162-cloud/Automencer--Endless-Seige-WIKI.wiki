@@ -43,7 +43,7 @@ Briefly explain:
 * Rewards and progress are saved between sessions.
 
 # Recommended Early Research
-* [Execution Speed](url)
+* [Execution Speed](https://github.com/dnault162-cloud/Automencer--Endless-Seige-WIKI/wiki/Programming#execution-speed)
 * [Action Capacity](url)
 * [Conditional Logic](url)
 * [Enemy Scanner](url)
