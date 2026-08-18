@@ -18,7 +18,7 @@
 ## Action Logic
 | level | Effect |
 | :--: | :--: |
-| 0 | No <if> conditions. Two tactical decisions per Cycle. |
+| 0 | No "if" conditions. Two tactical decisions per Cycle. |
 | 1 | Unlock basic <if> conditions. Three decisions per cycle. |
 | 2 | Unlocks <and> and <or>. Four decissions per cycle. |
 | 3 | Five decisions per cycle. |
